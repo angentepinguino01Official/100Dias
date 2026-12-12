@@ -1,7 +1,15 @@
+@font-face {
+    font-family: roboto;
+    src: url(font/roboto/Roboto-Bold.woff2);
+}
+@font-face {
+    font-family: pt-serif;
+    src: url(font/ptserif/pt-serif-italic.woff2);
+}
 html {
     scroll-behavior: smooth;
 }
-* {
+*{
     box-sizing: border-box;
 }
 header {
@@ -26,11 +34,14 @@ header div {
     text-decoration: none;
     letter-spacing: 0.16px;
 }
-#logo b {
+#logo b{
+    font-family: roboto;
     color: #e6c037;
     font-weight: 800;
+    font-size: large;
 }
 .milagros {
-    font-style: italic;
+    font-family: pt-serif;
     color: #fff;
+    font-size: large;
 }
