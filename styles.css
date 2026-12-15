@@ -45,3 +45,31 @@ header div {
     color: #fff;
     font-size: large;
 }
+#menu .active{
+    color: #fff;
+    text-decoration: underline 3px;
+    text-decoration-color: #e6c037;
+}
+#menu a {
+    color: #d3d3d3;
+}
+#minicio{
+    position: relative;
+    right: -880px;
+    top: -25px;
+}
+#mlogros{
+    position: relative;
+    right: -890px;
+    top: -25px;
+}
+#mvideo{
+    position: relative;
+    right: -900px;
+    top: -25px;
+}
+#mnoticias{
+    position: relative;
+    right: -910px;
+    top: -25px;
+}
