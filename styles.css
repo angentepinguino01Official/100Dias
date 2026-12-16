@@ -11,6 +11,9 @@ html {
 }
 *{
     box-sizing: border-box;
+    font-family: roboto;
+    text-decoration: none;
+    background-color: #0e2647;
 }
 header {
     background-color: #0e2647;
@@ -35,7 +38,6 @@ header div {
     letter-spacing: 0.16px;
 }
 #logo b{
-    font-family: roboto;
     color: #e6c037;
     font-weight: 800;
     font-size: large;
@@ -72,4 +74,17 @@ header div {
     position: relative;
     right: -910px;
     top: -25px;
+}
+#intro {
+    position: relative;
+}
+#banner {
+    transform: translate(0px);
+    display: block;
+  width: 1920px;
+  aspect-ratio: 16/9;
+  height: 720px;
+  object-fit: cover;
+  object-position: 40% 50%;
+  background: #0d2444;
 }
