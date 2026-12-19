@@ -13,10 +13,9 @@ html {
     box-sizing: border-box;
     font-family: roboto;
     text-decoration: none;
-    background-color: #0e2647;
 }
 header {
-    background-color: #0e2647;
+    background-color: #144274;
     color: #fff;
     position: fixed;
     top: 0;
@@ -38,7 +37,7 @@ header div {
     letter-spacing: 0.16px;
 }
 #logo b{
-    color: #e6c037;
+    color: #ffd801;
     font-weight: 800;
     font-size: large;
 }
@@ -50,7 +49,7 @@ header div {
 #menu .active{
     color: #fff;
     text-decoration: underline 3px;
-    text-decoration-color: #e6c037;
+    text-decoration-color: #ffd801;
 }
 #menu a {
     color: #d3d3d3;
@@ -79,12 +78,113 @@ header div {
     position: relative;
 }
 #banner {
-    transform: translate(0px);
     display: block;
-  width: 1920px;
-  aspect-ratio: 16/9;
-  height: 720px;
-  object-fit: cover;
-  object-position: 40% 50%;
-  background: #0d2444;
+    width: 100%;
+    height: auto;
+}
+.cm-stripe {
+    height: 6px;
+    width: 100%;
+}
+.cm-stripe i {
+    float: left;
+    height: 6px;
+}
+.cm-stripe i:first-child {
+    width: 50%;
+    background: #ffd801;
+}
+.cm-stripe i:nth-child(2) {
+    width: 25%;
+    background-color: #144274;
+}
+.cm-stripe i:last-child {
+    width: 25%;
+    background-color: #bd1719;
+}
+.cms {
+    padding: 64px 0;
+}
+#logros {
+    background-color: #fff8ec;
+}
+.cm-title {
+    letter-spacing: 1.44px;
+    text-transform: uppercase;
+    font-size: 12px;
+    color: #ffd801;
+    margin: 0 0 8px;
+}
+h2 {
+    font-size: 30px;
+    color: #144274;
+}
+h2 b {
+    font-family: pt-serif;
+    color: #ffd801;
+}
+hr {
+    float: left;
+    width: 56px;
+    height: 4px;
+    border-radius: 999px;
+    background-color: #144274;
+    color: #144274;
+}
+.cm-text {
+    font-size: 18px;
+    line-height: 28px;
+    color: #144274;
+    padding: 0 0 32px;
+    max-width: 640px;
+}
+#cm-pdf {
+    background-color: #fff;
+    color: black;
+    border: 1px solid #a3a3a3;
+    border-radius: 16px;
+    box-shadow: 2px 2px;
+    overflow: hidden;
+    margin: 0 auto;
+    width: 1200px;
+}
+#pdf-bar {
+    height: 50px;
+    background-color: #d0d3d6;
+}
+#badge {
+    position: relative;
+    right: -5px;
+    top: 13px;
+    font-size: 20px;
+    border: 1px solid #666666;
+    box-shadow: 2px 2px black;
+    background-color: #ffd801;
+    border-radius: 16px;
+}
+#n {
+    position: relative;
+    right: -7px;
+    top: 13px;
+    font-size: 20px;
+}
+#btn-abrir {
+    padding: 6px 14px;
+    background: transparent;
+    color: #144274;
+    position: relative;
+    top: -13px;
+    right: -850px;
+    border: 2px solid #144274;
+    border-radius: 5px;
+}
+#btn-dscg {
+    padding: 6px 14px;
+    background: #144274;
+    color: white;
+    position: relative;
+    top: -13px;
+    right: -852px;
+    border: 2px solid #144274;
+    border-radius: 5px; 
 }
