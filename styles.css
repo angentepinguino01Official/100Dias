@@ -2,18 +2,22 @@
     font-family: roboto;
     src: url(font/roboto/Roboto-Bold.woff2);
 }
+
 @font-face {
     font-family: pt-serif;
     src: url(font/ptserif/pt-serif-italic.woff2);
 }
+
 html {
     scroll-behavior: smooth;
 }
-*{
+
+* {
     box-sizing: border-box;
     font-family: roboto;
     text-decoration: none;
 }
+
 header {
     background-color: #144274;
     color: #fff;
@@ -23,91 +27,112 @@ header {
     right: 0;
     z-index: 2;
 }
+
 header div {
     align-content: center;
     height: 64px;
 }
+
 .cm-contanier {
     max-width: 1200px;
     margin: 0 auto;
     padding: 24px;
 }
+
 #logo {
     text-decoration: none;
     letter-spacing: 0.16px;
 }
-#logo b{
+
+#logo b {
     color: #ffd801;
     font-weight: 800;
     font-size: large;
 }
+
 .milagros {
     font-family: pt-serif;
     color: #fff;
     font-size: large;
 }
-#menu .active{
+
+#menu .active {
     color: #fff;
     text-decoration: underline 3px;
     text-decoration-color: #ffd801;
 }
+
 #menu a {
     color: #d3d3d3;
 }
-#minicio{
+
+#minicio {
     position: relative;
     right: -880px;
     top: -25px;
 }
-#mlogros{
+
+#mlogros {
     position: relative;
     right: -890px;
     top: -25px;
 }
-#mvideo{
+
+#mvideo {
     position: relative;
     right: -900px;
     top: -25px;
 }
-#mnoticias{
+
+#mnoticias {
     position: relative;
     right: -910px;
     top: -25px;
 }
+
 #intro {
     position: relative;
 }
+
 #banner {
     display: block;
     width: 100%;
     height: auto;
 }
+
 .cm-stripe {
     height: 6px;
     width: 100%;
 }
+
 .cm-stripe i {
     float: left;
     height: 6px;
 }
+
 .cm-stripe i:first-child {
     width: 50%;
     background: #ffd801;
 }
+
 .cm-stripe i:nth-child(2) {
     width: 25%;
     background-color: #144274;
 }
+
 .cm-stripe i:last-child {
     width: 25%;
     background-color: #bd1719;
 }
+
 .cms {
     padding: 64px 0;
 }
+
 #logros {
     background-color: #fff8ec;
 }
+
 .cm-title {
     letter-spacing: 1.44px;
     text-transform: uppercase;
@@ -115,14 +140,17 @@ header div {
     color: #ffd801;
     margin: 0 0 8px;
 }
+
 h2 {
     font-size: 30px;
     color: #144274;
 }
+
 h2 b {
     font-family: pt-serif;
     color: #ffd801;
 }
+
 hr {
     float: left;
     width: 56px;
@@ -131,6 +159,7 @@ hr {
     background-color: #144274;
     color: #144274;
 }
+
 .cm-text {
     font-size: 18px;
     line-height: 28px;
@@ -138,6 +167,7 @@ hr {
     padding: 0 0 32px;
     max-width: 640px;
 }
+
 #cm-pdf {
     background-color: #fff;
     color: black;
@@ -148,10 +178,12 @@ hr {
     margin: 0 auto;
     width: 1200px;
 }
+
 #pdf-bar {
     height: 50px;
     background-color: #d0d3d6;
 }
+
 #badge {
     position: relative;
     right: -5px;
@@ -162,12 +194,14 @@ hr {
     background-color: #ffd801;
     border-radius: 16px;
 }
+
 #n {
     position: relative;
     right: -7px;
     top: 13px;
     font-size: 20px;
 }
+
 #btn-abrir {
     padding: 6px 14px;
     background: transparent;
@@ -178,6 +212,7 @@ hr {
     border: 2px solid #144274;
     border-radius: 5px;
 }
+
 #btn-dscg {
     padding: 6px 14px;
     background: #144274;
@@ -186,5 +221,11 @@ hr {
     top: -13px;
     right: -852px;
     border: 2px solid #144274;
-    border-radius: 5px; 
+    border-radius: 5px;
+}
+
+.cm-frame {
+    display: block;
+    width: 100%;
+    height: 611.1px;
 }
